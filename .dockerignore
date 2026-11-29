@@ -1,0 +1,7 @@
+.git
+ansible
+k8s
+terraform
+Jenkinsfile
+README.md
+*.log

@@ -9,6 +9,7 @@ pipeline {
     environment {
         IMAGE_NAME     = 'todo-jenkins:v1'
         CONTAINER_NAME = 'todo-jenkins-container'
+        PATH           = "C:\\Users\\Nitro\\AppData\\Local\\Programs\\DockerDesktop\\resources\\bin;${env.PATH}"
     }
 
     stages {
